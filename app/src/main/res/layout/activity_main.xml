@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Status + Attitude -->
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nicht verbunden"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/txtAttitude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Roll: 0.00°   Pitch: 0.00°   Yaw: 0.00°"
+            android:textSize="14sp"
+            android:paddingBottom="16dp" />
+
+        <!-- Scan -->
+        <Button
+            android:id="@+id/btnScan"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="START SCAN" />
+
+        <!-- Überschrift Joystick -->
+
+
+        <!-- 1) GANZ OBEN: TILT UP SLOW / FAST -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btnTiltUpFast"
+                android:layout_width="match_parent"
+                android:layout_height="81dp"
+                android:layout_marginTop="4dp"
+                android:text="TILT UP FAST" />
+
+            <Button
+                android:id="@+id/btnTiltUpSlow"
+                android:layout_width="match_parent"
+                android:layout_height="81dp"
+                android:text="TILT UP SLOW" />
+
+
+        </LinearLayout>
+
+        <!-- kleiner Abstand -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="12dp" />
+
+        <!-- 2) MITTE: LINKS/RECHTS je zwei Buttons (FAST/SLOW) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- PAN LEFT FAST / SLOW (vertikal) -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnPanLeftFast"
+                    android:layout_width="0dp"
+                    android:layout_height="200dp"
+                    android:layout_weight="1"
+                    android:text="PAN LEFT FAST" />
+
+                <Button
+                    android:id="@+id/btnPanLeftSlow"
+                    android:layout_width="0dp"
+                    android:layout_height="200dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="4dp"
+                    android:text="PAN LEFT SLOW" />
+
+            </LinearLayout>
+
+
+            <!-- Abstand in der Mitte (optional, für Optik) -->
+            <View
+                android:layout_width="8dp"
+                android:layout_height="match_parent" />
+
+            <!-- PAN RIGHT SLOW / FAST (vertikal) -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnPanRightSlow"
+                    android:layout_width="0dp"
+                    android:layout_height="200dp"
+                    android:layout_weight="1"
+                    android:text="PAN RIGHT SLOW" />
+
+                <Button
+                    android:id="@+id/btnPanRightFast"
+                    android:layout_width="0dp"
+                    android:layout_height="200dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="4dp"
+                    android:text="PAN RIGHT FAST" />
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <!-- kleiner Abstand -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="12dp" />
+
+        <!-- 3) GANZ UNTEN: TILT DOWN SLOW / FAST -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btnTiltDownSlow"
+                android:layout_width="match_parent"
+                android:layout_height="81dp"
+                android:text="TILT DOWN SLOW" />
+
+            <Button
+                android:id="@+id/btnTiltDownFast"
+                android:layout_width="match_parent"
+                android:layout_height="81dp"
+                android:layout_marginTop="4dp"
+                android:text="TILT DOWN FAST" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
